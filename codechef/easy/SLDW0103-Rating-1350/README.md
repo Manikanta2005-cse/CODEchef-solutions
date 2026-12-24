@@ -70,22 +70,20 @@ abcccdefg
 **Language:** Java  
 **Runtime:** 0.19 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-24T05:46:35.063Z  
+**Submitted:** 2026-12-24T05:49:28.968Z  
 
 ```java
-import java.util.*;
-
 class Solution {
     public int longestUniqueSubstring(String s) {
-        Set<Character> set = new HashSet<>();
+        int[] freq = new int[256];
         int l = 0, ans = 0;
         for (int r = 0; r < s.length(); r++) {
             char c = s.charAt(r);
-            while (set.contains(c)) {
-                set.remove(s.charAt(l));
+            while (freq[c] > 0) {
+                freq[s.charAt(l)]--;
                 l++;
             }
-            set.add(c);
+            freq[c] = 1;
             ans = Math.max(ans, r - l + 1);
         }
         return ans;
