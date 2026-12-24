@@ -48,7 +48,7 @@ Substrings {abcbcde,abcbcd} follow the similar substring condition out of which 
 **Language:** Java  
 **Runtime:** 0.28 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-24T15:57:03.990Z  
+**Submitted:** 2026-12-24T16:00:46.644Z  
 
 ```java
 import java.util.*;
