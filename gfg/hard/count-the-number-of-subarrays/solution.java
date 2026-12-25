@@ -3,7 +3,7 @@ class Solution {
         return atMost(arr, r) - atMost(arr, l - 1);
     }
 
-    private int atMost(int[] arr, int k) {
+    int atMost(int[] arr, int k) {
         if (k < 0) return 0;
         int left = 0;
         long sum = 0;
