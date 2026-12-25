@@ -26,9 +26,9 @@ Therefore answer for this test case is 6.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0.43 s  
+**Runtime:** 0.41 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-25T16:16:50.686Z  
+**Submitted:** 2026-12-25T16:17:50.937Z  
 
 ```java
 class Solution {
@@ -36,7 +36,7 @@ class Solution {
         return atMost(arr, r) - atMost(arr, l - 1);
     }
 
-    private int atMost(int[] arr, int k) {
+    int atMost(int[] arr, int k) {
         if (k < 0) return 0;
         int left = 0;
         long sum = 0;
